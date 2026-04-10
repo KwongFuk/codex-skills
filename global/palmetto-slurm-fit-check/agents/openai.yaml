@@ -1,0 +1,4 @@
+interface:
+  display_name: "Palmetto Slurm Fit Check"
+  short_description: "Check Palmetto CPU/GPU fit before Slurm submits"
+  default_prompt: "Use $palmetto-slurm-fit-check to evaluate the best CPU/GPU request before submitting this Palmetto job."

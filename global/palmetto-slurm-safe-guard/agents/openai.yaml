@@ -1,0 +1,4 @@
+interface:
+  display_name: "Palmetto Slurm Safe Guard"
+  short_description: "Safe sbatch templates with checks, autosave, and monitoring."
+  default_prompt: "Use this skill when writing or updating Palmetto Slurm job scripts to enforce preflight safety checks, /scratch paths, resumable result saving, and low-noise runtime monitoring."

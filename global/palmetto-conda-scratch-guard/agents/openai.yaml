@@ -1,0 +1,4 @@
+interface:
+  display_name: "Palmetto Conda Scratch Guard"
+  short_description: "Create envs on scratch; run node/GPU/CUDA checks."
+  default_prompt: "Use /scratch/$USER/envs for new Conda environments on Palmetto. Before setup or runs, verify login-vs-compute node, GPU visibility, and CUDA readiness."

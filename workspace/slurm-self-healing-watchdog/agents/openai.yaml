@@ -1,0 +1,4 @@
+interface:
+  display_name: "Slurm Self Healing Watchdog"
+  short_description: "Watch Slurm jobs, repair failures, and retry safely"
+  default_prompt: "Use $slurm-self-healing-watchdog to watch this sbatch job, diagnose failures, apply minimal fixes, and retry up to 5 times."

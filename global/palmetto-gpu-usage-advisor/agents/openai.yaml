@@ -1,0 +1,4 @@
+interface:
+  display_name: "Palmetto GPU Usage Advisor"
+  short_description: "Summarize Palmetto GPU usage and suggest cards now"
+  default_prompt: "Use $palmetto-gpu-usage-advisor to inspect current Palmetto GPU usage and recommend the best GPU choice right now."

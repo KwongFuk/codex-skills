@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repro Record Workflow"
+  short_description: "Guide research reproduction and update CODEX record every task."
+  default_prompt: "Use this workflow for paper/code reproduction tasks and keep CODEX_RECORD.md updated after each subtask."

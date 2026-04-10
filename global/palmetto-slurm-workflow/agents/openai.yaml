@@ -1,0 +1,4 @@
+interface:
+  display_name: "Palmetto Slurm Workflow"
+  short_description: "Palmetto Slurm setup, submission, and troubleshooting."
+  default_prompt: "Use $palmetto-slurm-workflow to prepare Palmetto environments and run safe Slurm workflows end to end."

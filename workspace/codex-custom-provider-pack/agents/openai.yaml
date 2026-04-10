@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Custom Provider Pack"
+  short_description: "Configure mol.us.ci, keep model tables, and test custom-provider access"
+  default_prompt: "Use $codex-custom-provider-pack to configure Codex for https://api.mol.us.ci/v1, maintain the hosted/local model registry, or run helper checks and sample generation."

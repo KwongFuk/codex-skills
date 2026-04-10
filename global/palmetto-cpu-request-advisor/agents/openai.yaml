@@ -1,0 +1,4 @@
+interface:
+  display_name: "Palmetto CPU Request Advisor"
+  short_description: "Estimate and right-size CPU requests for Palmetto jobs"
+  default_prompt: "Use $palmetto-cpu-request-advisor to estimate how many CPUs this Palmetto CPU or GPU job should request before submission."
